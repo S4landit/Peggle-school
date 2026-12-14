@@ -176,5 +176,5 @@ MonoBehaviour:
   MultBounces: 4
   speed: 16
   RbGscale: 2
-  dif: 1.25
+  dif: 1.5
   ChipsUp: 4

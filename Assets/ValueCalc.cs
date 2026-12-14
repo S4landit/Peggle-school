@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 
@@ -15,6 +16,8 @@ public class ValueCalc : MonoBehaviour
     [SerializeField] private TextMeshProUGUI MultTxt;
     [SerializeField] private TextMeshProUGUI BallsTxt;
 
+    [SerializeField] private TextMeshProUGUI ScoreTxt2;
+    [SerializeField] private GameObject TxT2Obj;
     [SerializeField] private GameObject winUI;
     [SerializeField] private GameObject loseUI;
     public bool finished = false;
@@ -43,6 +46,7 @@ public class ValueCalc : MonoBehaviour
         Score += (Chips * Mult);
         ScoreTxt.text = Score.ToString();
         if (Score > highscore) highscore = Score;
+        StartCoroutine(DisplayScore());
 
         if (Score >= RequiredScore)
         {
@@ -64,5 +68,12 @@ public class ValueCalc : MonoBehaviour
                 pongWav.Play();
                 break;
         }
+    }
+    private IEnumerator DisplayScore()
+    {
+        ScoreTxt2.text = (Chips * Mult).ToString();
+        TxT2Obj.SetActive(true);
+        yield return new WaitForSeconds(0.5f);
+        TxT2Obj.SetActive(false);
     }
 }

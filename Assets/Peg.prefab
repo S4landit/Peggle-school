@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5607842243078099051}
   - component: {fileID: 4545995817579721297}
   - component: {fileID: 1454910935990903276}
-  - component: {fileID: 2706576238031093806}
+  - component: {fileID: 1706310994478359511}
   m_Layer: 0
   m_Name: Peg
   m_TagString: peg
@@ -130,7 +130,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.48
---- !u!114 &2706576238031093806
+--- !u!114 &1706310994478359511
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -141,8 +141,12 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b672f28288bc6524e8aaf7e6d1bc7f58, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  logic: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::PegSc
   collider: {fileID: 1454910935990903276}
-  pointsTxt: {fileID: 0}
+  HP: 4
+  hitcol:
+  - {r: 0.69728255, g: 0.6273585, b: 1, a: 1}
+  - {r: 1, g: 0.030612245, b: 0, a: 1}
+  - {r: 1, g: 0.4713461, b: 0, a: 1}
+  - {r: 0, g: 0, b: 1, a: 1}
   col: {r: 0, g: 0, b: 0, a: 1}
