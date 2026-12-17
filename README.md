@@ -19,21 +19,22 @@ Structuur van het level
 
 Levelschets
 
-    Maak een eenvoudige schets van je startlevel met schietplek, targets en onderzijde.
-    Voeg de schets toe aan de README.
+   <img width="667" height="492" alt="grafik" src="https://github.com/user-attachments/assets/eeb55669-ec30-4989-9136-a4ae0b589cd4" />
+
 
 Reflectie – Week 1
 
-Beantwoord kort in je README:
+    Ik heb deze week een concept gemaakt en een simpel peggle spel. Er is nog geen kanon, maar een vallende bal en een peg om tegenaan te botsen, die ik zou kunnen klonen om hem werkende te maken.
+    Ik heb een aantal fouten gemaakt en van geleerd, zoals dat mijn Peg geen trigger moest zijn :P
 
-    Wat heb je deze week gemaakt.
-    Hoe heb je dit aangepakt.
-    Waar liep je tegenaan en hoe heb je dat opgelost of wat heb je nodig.
-    Welke theorie of Unity-onderdelen heb je geleerd of toegepast.
+Reflectie – Week 2
 
-Checklist voordat je inlevert
+    Ik heb mijn Pegs laten inspawnen, wat een paar keer misging. Mijn while-loop werkte niet helemaal en mijn Unity liep volledig vast, dat was leuk. Uiteindelijk heb ik tijdelijk een array gemaakt met een gemakkelijk Python-script en die in c# gezet. Het kanon werkt en draait mee met de muis, maar schiet nog geen ballen, en laat ze inplaats daarvan vallen
 
-    Project opent in Unity en is opgeslagen in je repo.
-    README bevat je concept, levelschets en reflectie van Week 1.
-    Minimaal één commit en push van vandaag zichtbaar.
-    Git-link staat in Simulise.
+Reflectie – Week 3
+
+    Ik heb een UI en een manager gemaakt. De manager past de UI aan met functies die vanuit andere scripts, voornamelijk de bal, worden aangeroepen. Ik heb sound effects toegevoegt voor als de bal een peg raakt, ik heb het kanon laten schieten en ik heb balken toegevoegd die zorgen dat je je bal niet teveel naar links of rechts kan schieten. Ik heb de UI voor nu van Balatro 1:1 overgenomen, uit gebrek aan een eigen art direction.
+
+Reflectie – Week 4
+
+    Het kanon laad nu op gebaseerd op hoelang je de spatiebalk indrukt, ik heb hier voor nu nog geen zichtbare indicator voor. De pegs gaan kapot als je ze 3 keer raakt en knipperen blauw - oranje - rood als een indicator. Er is een mini-"animatie" die laat zien hoeveel je precies hebt gescoord met deze bal, en verder heb ik bestaande scripts, zoals de peggle-spawner, die nu een while-loop gebruikt in plaats van een hardcoded array met 69 items. 
