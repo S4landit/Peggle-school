@@ -10,7 +10,9 @@ public class PegSc : MonoBehaviour
 
     [SerializeField] private int HP = 4;
     private GameObject Logic;
+    private GameObject MainCam;
     private Comboshit combo;
+    private Shake Screenshake;
     [SerializeField] private Color[] hitcol = {Color.white, Color.red, Color.orange, Color.blue};
 
     public string mycol;
@@ -19,8 +21,10 @@ public class PegSc : MonoBehaviour
     public Color col = new Color(0, 0, 0, 1);
     void Start()
     {
+        MainCam = GameObject.Find("Camera");
         Logic = GameObject.Find("LogicThingIg");
         combo = Logic.GetComponent<Comboshit>();
+        Screenshake = MainCam.GetComponent<Shake>();
 
         lr = GetComponent<SpriteRenderer>();
         pegc = getColor();
@@ -33,7 +37,7 @@ public class PegSc : MonoBehaviour
         {
             HP--;
             StartCoroutine(ColorBlink());
-
+            StartCoroutine(Screenshake.Shaking());
             if (HP <= 0)
             {
                 Destroy(gameObject);

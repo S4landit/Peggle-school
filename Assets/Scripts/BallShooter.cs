@@ -40,7 +40,9 @@ public class BallShooter : MonoBehaviour
             isCharging = true;
             if (isCharging) {
                 chargeTime += Time.deltaTime * chargeSpeed;
-                lr.color = new Color(200, 0, 0);
+                lr.color = Color.Lerp(Color.white, Color.red, chargeTime / 2);
+
+
             }
         }
         if (Input.GetKeyUp(KeyCode.Space) && lst.Count == 0 && !logic.finished)
