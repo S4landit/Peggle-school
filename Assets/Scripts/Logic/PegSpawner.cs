@@ -4,7 +4,7 @@ using UnityEngine;
 public class PegSpawner : MonoBehaviour
 {
 
-    [SerializeField]private GameObject Peg;
+    [SerializeField]private GameObject[] Peg;
     [SerializeField] private float screenleft = -4.5f;
     [SerializeField] private float screenright = 9.5f;
     [SerializeField] private float screentop = 1f;
@@ -16,21 +16,16 @@ public class PegSpawner : MonoBehaviour
     private Vector3[] Spawn;
 
     [SerializeField] private List<Vector3> spawncoords = new List<Vector3>() { };
-    [SerializeField]
-    private string[] colours = {
-        "red", "green", "blue", "Yellow"
-    };
     private void Start()
     {
+        
+
         rptX = screenleft;
         rptY = screentop;
-
-
         Spawn = GenerateSpawn();
 
-
         for (int i = 0; i < Spawn.Length; i++) {
-            Instantiate(Peg, Spawn[i], Quaternion.identity);
+            Instantiate(Peg[Random.Range(0, 4)], Spawn[i], Quaternion.identity);
         }
 
     }

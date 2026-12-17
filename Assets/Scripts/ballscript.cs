@@ -1,7 +1,3 @@
-using NUnit.Framework;
-using System.Collections;
-using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class ballscript : MonoBehaviour
@@ -17,8 +13,6 @@ public class ballscript : MonoBehaviour
     public float speed = 0f;
     [SerializeField] private float RbGscale = 2f; 
 
-
-    private float count = 0f;
     [SerializeField] private float dif = 1.5f;
     private GameObject Calculator;
     private ValueCalc logic;
@@ -40,13 +34,12 @@ public class ballscript : MonoBehaviour
 
     private void Update()
     {
-        //transform.position += direction * Time.deltaTime * speed;
         if (bounces >= MultBounces)
         {
             logic.Mult += logic.levelMult;
             bounces = 0;
             logic.UpdateTxt(); 
-            MultBounces = MultBounces * 1.25f;
+            MultBounces = MultBounces * dif;
         }
 
         if (gameObject.transform.position.y < -5.5)
@@ -69,8 +62,7 @@ public class ballscript : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collider)
     {
-
-        if (collider.gameObject.CompareTag("peg"))
+        if (collider.gameObject.CompareTag("pegBlue") || collider.gameObject.CompareTag("pegRed") || collider.gameObject.CompareTag("pegGreen") || collider.gameObject.CompareTag("pegYellow"))
         {
             logic.Chips += ChipsUp;
             bounces += 1;

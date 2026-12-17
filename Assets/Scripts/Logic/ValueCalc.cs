@@ -21,7 +21,7 @@ public class ValueCalc : MonoBehaviour
     [SerializeField] private GameObject winUI;
     [SerializeField] private GameObject loseUI;
     public bool finished = false;
-
+    private PegSpawner pegspawn;
     public float Chips = 0f;
     public float Mult = 0f;
     public float levelMult = 1;
@@ -33,6 +33,8 @@ public class ValueCalc : MonoBehaviour
         ChipsTxt.text = Chips.ToString();
         MultTxt.text = Mult.ToString();
         BallsTxt.text = balls.ToString();
+
+        pegspawn = gameObject.GetComponent<PegSpawner>();
     }
 
     public void UpdateTxt() {
