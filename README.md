@@ -29,12 +29,25 @@ Reflectie – Week 1
 
 Reflectie – Week 2
 
-    Ik heb mijn Pegs laten inspawnen, wat een paar keer misging. Mijn while-loop werkte niet helemaal en mijn Unity liep volledig vast, dat was leuk. Uiteindelijk heb ik tijdelijk een array gemaakt met een gemakkelijk Python-script en die in c# gezet. Het kanon werkt en draait mee met de muis, maar schiet nog geen ballen, en laat ze inplaats daarvan vallen
+    Ik heb mijn Pegs laten inspawnen, wat een paar keer misging. Mijn while-loop werkte niet helemaal en mijn Unity liep volledig vast, dat was leuk.
+    Uiteindelijk heb ik tijdelijk een array gemaakt met een gemakkelijk Python-script en die in c# gezet. 
+    Het kanon werkt en draait mee met de muis, maar schiet nog geen ballen, en laat ze inplaats daarvan vallen
 
 Reflectie – Week 3
 
-    Ik heb een UI en een manager gemaakt. De manager past de UI aan met functies die vanuit andere scripts, voornamelijk de bal, worden aangeroepen. Ik heb sound effects toegevoegt voor als de bal een peg raakt, ik heb het kanon laten schieten en ik heb balken toegevoegd die zorgen dat je je bal niet teveel naar links of rechts kan schieten. Ik heb de UI voor nu van Balatro 1:1 overgenomen, uit gebrek aan een eigen art direction.
+    Ik heb een UI en een manager gemaakt. De manager past de UI aan met functies die vanuit andere scripts, voornamelijk de bal, worden aangeroepen. Ik heb sound effects toegevoegt voor als de bal een peg raakt,
+    ik heb het kanon laten schieten en ik heb balken toegevoegd die zorgen dat je je bal niet teveel naar links of rechts kan schieten.
+    Ik heb de UI voor nu van Balatro 1:1 overgenomen, uit gebrek aan een eigen art direction.
 
 Reflectie – Week 4
 
-    Het kanon laad nu op gebaseerd op hoelang je de spatiebalk indrukt, ik heb hier voor nu nog geen zichtbare indicator voor. De pegs gaan kapot als je ze 3 keer raakt en knipperen blauw - oranje - rood als een indicator. Er is een mini-"animatie" die laat zien hoeveel je precies hebt gescoord met deze bal, en verder heb ik bestaande scripts, zoals de peggle-spawner, die nu een while-loop gebruikt in plaats van een hardcoded array met 69 items. 
+    Het kanon laad nu op gebaseerd op hoelang je de spatiebalk indrukt, ik heb hier voor nu nog geen zichtbare indicator voor. De pegs gaan kapot als je ze 3 keer raakt en knipperen blauw - oranje - rood als een indicator. 
+    Er is een mini-"animatie" die laat zien hoeveel je precies hebt gescoord met deze bal, en verder heb ik bestaande scripts, zoals de peggle-spawner, die nu een while-loop gebruikt in plaats van een hardcoded array met 69 items.
+
+Reflectie - Week 5
+
+    Ik heb ook gekleurde pegs toegevoegd voor een beter combo-systeem, omdat het huidige enigzins onlogisch en oneerlijk is.
+    Het kanon gebruikt nu addforce in plaats van een timer. De main gameplay loop is zo goed als af, en ik ben begonnen met de shop
+
+<img width="1661" height="1000" alt="Schermafbeelding 2026-12-17 125713" src="https://github.com/user-attachments/assets/ee615200-e753-4505-9678-e12b2450300d" />
+
