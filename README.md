@@ -42,6 +42,12 @@ Reflectie – Week 3
 Reflectie – Week 4
 
     Het kanon laad nu op gebaseerd op hoelang je de spatiebalk indrukt, ik heb hier voor nu nog geen zichtbare indicator voor. De pegs gaan kapot als je ze 3 keer raakt en knipperen blauw - oranje - rood als een indicator. 
-    Er is een mini-"animatie" die laat zien hoeveel je precies hebt gescoord met deze bal, en verder heb ik bestaande scripts, zoals de peggle-spawner, die nu een while-loop gebruikt in plaats van een hardcoded array met 69 items. 
+    Er is een mini-"animatie" die laat zien hoeveel je precies hebt gescoord met deze bal, en verder heb ik bestaande scripts, zoals de peggle-spawner, die nu een while-loop gebruikt in plaats van een hardcoded array met 69 items.
+
+Reflectie - Week 5
+
     Ik heb ook gekleurde pegs toegevoegd voor een beter combo-systeem, omdat het huidige enigzins onlogisch en oneerlijk is.
-    Het kanon gebruikt nu addforce in plaats van een timer.
+    Het kanon gebruikt nu addforce in plaats van een timer. De main gameplay loop is zo goed als af, en ik ben begonnen met de shop
+
+<img width="1661" height="1000" alt="Schermafbeelding 2026-12-17 125713" src="https://github.com/user-attachments/assets/ee615200-e753-4505-9678-e12b2450300d" />
+
