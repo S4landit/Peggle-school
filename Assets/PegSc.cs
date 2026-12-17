@@ -22,7 +22,7 @@ public class PegSc : MonoBehaviour
         if (collider.gameObject.CompareTag("ball"))
         {
             HP--;
-            StartCoroutine(BlinkRed());
+            StartCoroutine(ColorBlink());
 
             if (HP <= 0)
             {
@@ -30,7 +30,7 @@ public class PegSc : MonoBehaviour
             }
         }
     }
-    private IEnumerator BlinkRed()
+    private IEnumerator ColorBlink()
     {
         lr.color = hitcol[HP];
         yield return new WaitForSeconds(0.1f);

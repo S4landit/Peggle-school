@@ -18,7 +18,7 @@ public class PegSpawner : MonoBehaviour
     [SerializeField] private List<Vector3> spawncoords = new List<Vector3>() { };
     [SerializeField]
     private string[] colours = {
-        "red", "green", "blue", "yellow"
+        "red", "green", "blue", "Yellow"
     };
     private void Start()
     {

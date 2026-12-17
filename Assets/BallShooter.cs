@@ -1,21 +1,23 @@
 using System.Collections.Generic;
+using Unity.Mathematics;
 using UnityEditorInternal;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class BallShooter : MonoBehaviour
 {
-    [SerializeField] private ballscript bs;
+    private ballscript bs;
     [SerializeField] private GameObject ball;
     [SerializeField] private ValueCalc logic;
 
-    [SerializeField] private float chargeSpeed = 3f;
+    [SerializeField] private float chargeSpeed = 1.5f;
     [SerializeField] private float maxCharge = 2f;
     public float chargeTime;
     private bool isCharging;
+    [SerializeField] private float force = 1300f;
 
     private SpriteRenderer lr;
-    
+    private Color col;
 
 
     public List<GameObject> lst = new List<GameObject>();
@@ -38,16 +40,25 @@ public class BallShooter : MonoBehaviour
             isCharging = true;
             if (isCharging) {
                 chargeTime += Time.deltaTime * chargeSpeed;
+                lr.color = new Color(200, 0, 0);
             }
         }
         if (Input.GetKeyUp(KeyCode.Space) && lst.Count == 0 && !logic.finished)
         {
+            lr.color = Color.white;
             lst.Add(Instantiate(ball));
             lst[0].transform.position = transform.position - transform.up * offset;
             bs = lst[0].GetComponent<ballscript>();
             bs.direction = -transform.up;
-            if (chargeTime  < 0.3f) {
+            
+            if (chargeTime < 0.3f)
+            {
                 bs.Falldown();
+            }
+            else {
+                bs.transform.rotation = transform.rotation;
+                
+                bs.rb.AddForce(-bs.transform.up * force * chargeTime, ForceMode2D.Impulse);
             }
             logic.balls = logic.balls - 1;
             logic.UpdateTxt();
@@ -55,23 +66,6 @@ public class BallShooter : MonoBehaviour
 
 
 
-        //if (Input.GetKeyDown(KeyCode.Space) && lst.Count == 0 && !logic.finished) {
-        //    //while (Input.GetKey(KeyCode.Space)) {
-        //    //    ballforce += 0.1f * Time.deltaTime;
-        //    //    colCharge -= 25f;
-        //    //    ChangeColor(colCharge);
-        //    //}
-        //    lst.Add(Instantiate(ball));
-        //    lst[0].transform.position = transform.position - transform.up * offset;
-        //    bs = lst[0].GetComponent<ballscript>();
-        //    bs.direction = -transform.up;
-        //    //bs.shootforce = ballforce; 
-        //    logic.balls = logic.balls - 1;
-        //    logic.UpdateTxt();
-        //    ballforce = 0f;
-        //    //colCharge = 255;
-        //    //ChangeColor(colCharge);
-        //}
         if (logic.balls == 0 && lst.Count == 0) {
             logic.GameOver();
         }

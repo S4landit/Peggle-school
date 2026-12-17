@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -13,12 +14,11 @@ public class ballscript : MonoBehaviour
     [SerializeField] private float MultBounces = 4f;
     private float bounces;
 
-    public float speed = 18f;
+    public float speed = 0f;
     [SerializeField] private float RbGscale = 2f; 
 
-    private bool falls = false;
 
-
+    private float count = 0f;
     [SerializeField] private float dif = 1.5f;
     private GameObject Calculator;
     private ValueCalc logic;
@@ -35,12 +35,12 @@ public class ballscript : MonoBehaviour
         logic = Calculator.GetComponent<ValueCalc>();
         bounces = MultBounces - 1f;
 
-        if (!falls) speed = speed * ballShooter.chargeTime;
+
     }
 
     private void Update()
     {
-        transform.position += direction * Time.deltaTime * speed;
+        //transform.position += direction * Time.deltaTime * speed;
         if (bounces >= MultBounces)
         {
             logic.Mult += logic.levelMult;
@@ -58,23 +58,18 @@ public class ballscript : MonoBehaviour
 
             ballShooter.chargeTime = 0;
         }
-            
-        //if (falls)
+        
         
     }
     public void Falldown()
     {
-        falls = true;
         speed = 0;
         rb.gravityScale = RbGscale;
     }
+
     void OnCollisionEnter2D(Collision2D collider)
     {
-        if (collider.gameObject.CompareTag("bar") || collider.gameObject.CompareTag("peg")) {
-            if (!falls) {
-                Falldown();
-            }
-        }
+
         if (collider.gameObject.CompareTag("peg"))
         {
             logic.Chips += ChipsUp;
@@ -83,6 +78,7 @@ public class ballscript : MonoBehaviour
             logic.playsfx("Pong");
         }
     }
+
 }
 
 

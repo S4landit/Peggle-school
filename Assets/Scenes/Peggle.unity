@@ -1979,12 +1979,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16509c751b6ed3c47a2bbe7a090aa89c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  bs: {fileID: 3599693000542668814, guid: 4b40962801b865b44a9b85515c5b4260, type: 3}
   ball: {fileID: 7236906854238131564, guid: 4b40962801b865b44a9b85515c5b4260, type: 3}
   logic: {fileID: 1528036655}
   chargeSpeed: 1.5
   maxCharge: 2
   chargeTime: 0
+  force: 25
   lst: []
   offset: 1
 --- !u!1 &785016420
@@ -5743,7 +5743,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 15}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2085744981}
